@@ -1,20 +1,3 @@
 {
-  "transactions": [
-    {
-      "id": 1779677804667,
-      "title": "salaray",
-      "amount": 12000,
-      "type": "income",
-      "category": "Salary",
-      "date": "25/5/2026"
-    },
-    {
-      "id": 1779677845888,
-      "title": "rent",
-      "amount": 7800,
-      "type": "expense",
-      "category": "Other",
-      "date": "25/5/2026"
-    }
-  ]
+  "transactions": []
 }
